@@ -1,1 +1,83 @@
-IyBWb2x1bWUgcGF0aHMgYXJlIHJlbGF0aXZlIHRvIHRoaXMgcmVwbyByb290ICh0aGUgUGkgZm9sZGVyIHRoYXQgYWxzbyBob2xkcwojIHRoZSBkYXRhIGZvbGRlcnMpLiBJZiB0aGUgUGkgc3RpbGwgdXNlcyBhYnNvbHV0ZSBwYXRocyBzdWNoIGFzCiMgL2hvbWUvc2VydmljZXMvaGEvaG9tZWFzc2lzdGFudC9jb25maWcsIGVpdGhlciBtb3ZlL3N5bWxpbmsgdGhlIGRhdGEgaGVyZQojIG9yIGVkaXQgdGhlIHBhdGhzIGJlbG93IOKAlCBkbyBub3QgbWl4IHRoZSB0d28gbGF5b3V0cy4Kc2VydmljZXM6CiAgZmxhcmVzb2x2ZXJyOgogICAgaW1hZ2U6IGdoY3IuaW8vZmxhcmVzb2x2ZXJyL2ZsYXJlc29sdmVycjpsYXRlc3QKICAgIGNvbnRhaW5lcl9uYW1lOiBmbGFyZXNvbHZlcnIKICAgIGVudmlyb25tZW50OgogICAgICBUWjogJHtUWjotQW1lcmljYS9Mb3NfQW5nZWxlc30KICAgICAgTE9HX0xFVkVMOiBpbmZvCiAgICBwb3J0czoKICAgICAgLSAiODE5MTo4MTkxIgogICAgcmVzdGFydDogdW5sZXNzLXN0b3BwZWQKCiAgaG9tZWFzc2lzdGFudDoKICAgIGltYWdlOiAke0hBX0lNQUdFOi1naGNyLmlvL2hvbWUtYXNzaXN0YW50L2hvbWUtYXNzaXN0YW50fToke0hBX1RBRzotc3RhYmxlfQogICAgY29udGFpbmVyX25hbWU6IGhvbWVhc3Npc3RhbnQKICAgIHZvbHVtZXM6CiAgICAgIC0gLi9ob21lYXNzaXN0YW50L2NvbmZpZzovY29uZmlnCiAgICAgIC0gLi9ob21lYXNzaXN0YW50L2Rvd25sb2FkczovZG93bmxvYWRzCiAgICAgIC0gL3J1bi9kYnVzOi9ydW4vZGJ1czpybwogICAgICAtIC9ldGMvbG9jYWx0aW1lOi9ldGMvbG9jYWx0aW1lOnJvCiAgICBkZXZpY2VzOgogICAgICAtIC9kZXYvdHR5VVNCMDovZGV2L3R0eVVTQjAKICAgIGVudmlyb25tZW50OgogICAgICBUWjogJHtUWjotQW1lcmljYS9Mb3NfQW5nZWxlc30KICAgIG5ldHdvcmtfbW9kZTogaG9zdAogICAgcHJpdmlsZWdlZDogdHJ1ZQogICAgcmVzdGFydDogdW5sZXNzLXN0b3BwZWQKICAgIGRlcGVuZHNfb246CiAgICAgIC0gbW9zcXVpdHRvCgogIG1vc3F1aXR0bzoKICAgIGltYWdlOiBlY2xpcHNlLW1vc3F1aXR0bzoyCiAgICBjb250YWluZXJfbmFtZTogbW9zcXVpdHRvCiAgICB2b2x1bWVzOgogICAgICAtIC4vbW9zcXVpdHRvL2NvbmZpZzovbW9zcXVpdHRvL2NvbmZpZwogICAgICAtIC4vbW9zcXVpdHRvL2RhdGE6L21vc3F1aXR0by9kYXRhCiAgICAgIC0gLi9tb3NxdWl0dG8vbG9nOi9tb3NxdWl0dG8vbG9nCiAgICBlbnZpcm9ubWVudDoKICAgICAgVFo6ICR7VFo6LUFtZXJpY2EvTG9zX0FuZ2VsZXN9CiAgICBuZXR3b3JrX21vZGU6IGhvc3QKICAgIHJlc3RhcnQ6IHVubGVzcy1zdG9wcGVkCgogIG5vZGVyZWQ6CiAgICBpbWFnZTogbm9kZXJlZC9ub2RlLXJlZDpsYXRlc3QKICAgIGNvbnRhaW5lcl9uYW1lOiBub2RlcmVkCiAgICB2b2x1bWVzOgogICAgICAtIC4vbm9kZXJlZC9kYXRhOi9kYXRhCiAgICBlbnZpcm9ubWVudDoKICAgICAgVFo6ICR7VFo6LUFtZXJpY2EvTG9zX0FuZ2VsZXN9CiAgICBuZXR3b3JrX21vZGU6IGhvc3QKICAgIHJlc3RhcnQ6IHVubGVzcy1zdG9wcGVkCiAgICBkZXBlbmRzX29uOgogICAgICAtIGhvbWVhc3Npc3RhbnQKICAgICAgLSBtb3NxdWl0dG8KCiAgdnNjb2RlOgogICAgaW1hZ2U6IGNvZGVyY29tL2NvZGUtc2VydmVyOmxhdGVzdAogICAgY29udGFpbmVyX25hbWU6IHZzY29kZQogICAgdm9sdW1lczoKICAgICAgLSAuL3ZzY29kZS9jb2RlOi9ob21lL2NvZGVyL2NvZGUKICAgICAgLSAuL2hvbWVhc3Npc3RhbnQvY29uZmlnOi9ob21lL2NvZGVyL2NvZGUvaGFfY29uZmlnCiAgICBlbnZpcm9ubWVudDoKICAgICAgVFo6ICR7VFo6LUFtZXJpY2EvTG9zX0FuZ2VsZXN9CiAgICAgIFBBU1NXT1JEOiAke1ZTQ09ERV9QQVNTV09SRDo/c2V0IFZTQ09ERV9QQVNTV09SRCBpbiAuZW52fQogICAgbmV0d29ya19tb2RlOiBob3N0CiAgICByZXN0YXJ0OiB1bmxlc3Mtc3RvcHBlZAoKICAjIGZyaWdhdGU6CiAgIyAgIGltYWdlOiBnaGNyLmlvL2JsYWtlYmxhY2tzaGVhci9mcmlnYXRlOnN0YWJsZQogICMgICBjb250YWluZXJfbmFtZTogZnJpZ2F0ZQogICMgICBzaG1fc2l6ZTogNjRtYgogICMgICB2b2x1bWVzOgogICMgICAgIC0gLi9mcmlnYXRlL2NvbmZpZzovY29uZmlnCiAgIyAgICAgLSAuL2ZyaWdhdGUvc3RvcmFnZTovbWVkaWEvZnJpZ2F0ZQogICMgICAgIC0gL2V0Yy9sb2NhbHRpbWU6L2V0Yy9sb2NhbHRpbWU6cm8KICAjICAgZW52aXJvbm1lbnQ6CiAgIyAgICAgVFo6ICR7VFo6LUFtZXJpY2EvTG9zX0FuZ2VsZXN9CiAgIyAgIG5ldHdvcmtfbW9kZTogaG9zdAogICMgICBwcml2aWxlZ2VkOiB0cnVlCiAgIyAgIHJlc3RhcnQ6IHVubGVzcy1zdG9wcGVkCg==
+# Volume paths are relative to this repo root (the Pi folder that also holds
+# the data folders). If the Pi still uses absolute paths such as
+# /home/services/ha/homeassistant/config, either move/symlink the data here
+# or edit the paths below — do not mix the two layouts.
+services:
+  flaresolverr:
+    image: ghcr.io/flaresolverr/flaresolverr:latest
+    container_name: flaresolverr
+    environment:
+      TZ: ${TZ:-America/Los_Angeles}
+      LOG_LEVEL: info
+    ports:
+      - "8191:8191"
+    restart: unless-stopped
+
+  homeassistant:
+    image: ${HA_IMAGE:-ghcr.io/home-assistant/home-assistant}:${HA_TAG:-stable}
+    container_name: homeassistant
+    volumes:
+      - ./homeassistant/config:/config
+      - ./homeassistant/downloads:/downloads
+      - /run/dbus:/run/dbus:ro
+      - /etc/localtime:/etc/localtime:ro
+    devices:
+      - /dev/ttyUSB0:/dev/ttyUSB0
+    environment:
+      TZ: ${TZ:-America/Los_Angeles}
+    network_mode: host
+    privileged: true
+    restart: unless-stopped
+    depends_on:
+      - mosquitto
+
+  mosquitto:
+    image: eclipse-mosquitto:2
+    container_name: mosquitto
+    volumes:
+      - ./mosquitto/config:/mosquitto/config
+      - ./mosquitto/data:/mosquitto/data
+      - ./mosquitto/log:/mosquitto/log
+    environment:
+      TZ: ${TZ:-America/Los_Angeles}
+    network_mode: host
+    restart: unless-stopped
+
+  nodered:
+    image: nodered/node-red:latest
+    container_name: nodered
+    volumes:
+      - ./nodered/data:/data
+    environment:
+      TZ: ${TZ:-America/Los_Angeles}
+    network_mode: host
+    restart: unless-stopped
+    depends_on:
+      - homeassistant
+      - mosquitto
+
+  vscode:
+    image: codercom/code-server:latest
+    container_name: vscode
+    volumes:
+      - ./vscode/code:/home/coder/code
+      - ./homeassistant/config:/home/coder/code/ha_config
+    environment:
+      TZ: ${TZ:-America/Los_Angeles}
+      PASSWORD: ${VSCODE_PASSWORD:?set VSCODE_PASSWORD in .env}
+    network_mode: host
+    restart: unless-stopped
+
+  # frigate:
+  #   image: ghcr.io/blakeblackshear/frigate:stable
+  #   container_name: frigate
+  #   shm_size: 64mb
+  #   volumes:
+  #     - ./frigate/config:/config
+  #     - ./frigate/storage:/media/frigate
+  #     - /etc/localtime:/etc/localtime:ro
+  #   environment:
+  #     TZ: ${TZ:-America/Los_Angeles}
+  #   network_mode: host
+  #   privileged: true
+  #   restart: unless-stopped
