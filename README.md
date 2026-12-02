@@ -1,1 +1,78 @@
-IyBoYS1jb250YWluZXIKCkhvbWUgQXNzaXN0YW50ICsgc2VydmljZXMgb24gYSBSYXNwYmVycnkgUGkgNSAobGludXgvYXJtNjQpLCBydW4gd2l0aCBEb2NrZXIgQ29tcG9zZS4KClJlcG8gcm9vdCAqKmlzKiogdGhlIGZvbGRlciBvbiB0aGUgUGk6IGNvbXBvc2UsIHNjcmlwdHMgYW5kIHRoZSBzZXJ2aWNlcycgZGF0YQpmb2xkZXJzIGxpdmUgc2lkZSBieSBzaWRlLiBEYXRhIGZvbGRlcnMgYXJlIG5ldmVyIGNvbW1pdHRlZCAoc2VlIGAuZ2l0aWdub3JlYCkuCgpgYGAKaGEtY29udGFpbmVyLwrilJzilIDilIAgY29tcG9zZS55YW1sICAgICAgICAgICMgYWxsIHNlcnZpY2VzCuKUnOKUgOKUgCAuZW52ICAgICAgICAgICAgICAgICAgIyBsb2NhbCBvbmx5IOKAlCBpbWFnZSBzd2l0Y2gsIHRhZywgc2VjcmV0cwrilJzilIDilIAgVGFza2ZpbGUueW1sICAgICAgICAgICMgdGFzayB1cCAvIGRvd24gLyB1cGdyYWRlIC8gLi4uCuKUnOKUgOKUgCBzY3JpcHRzLwrilJzilIDilIAgaGEtaW1hZ2UvICAgICAgICAgICAgICMgcGF0Y2hlZCBIb21lIEFzc2lzdGFudCBpbWFnZSAob3B0aW9uYWwsIHNlZSBiZWxvdykK4pSc4pSA4pSAIGhvbWVhc3Npc3RhbnQvICAgICAgICAjIGRhdGEg4oCUIE5PVCBpbiBnaXQK4pSc4pSA4pSAIG1vc3F1aXR0by8gICAgICAgICAgICAjIGRhdGEg4oCUIE5PVCBpbiBnaXQK4pSc4pSA4pSAIG5vZGVyZWQvICAgICAgICAgICAgICAjIGRhdGEg4oCUIE5PVCBpbiBnaXQK4pSc4pSA4pSAIHZzY29kZS8gICAgICAgICAgICAgICAjIGRhdGEg4oCUIE5PVCBpbiBnaXQK4pSc4pSA4pSAIGZyaWdhdGUvICAgICAgICAgICAgICAjIGRhdGEg4oCUIE5PVCBpbiBnaXQgKHNlcnZpY2Ugbm90IGVuYWJsZWQgeWV0KQrilJTilIDilIAgZmxhcmVzb2x2ZXJyLyAgICAgICAgICMgZGF0YSDigJQgTk9UIGluIGdpdApgYGAKCiMjIEJvb3RzdHJhcCBvbiB0aGUgUGkKCmBgYGJhc2gKZ2l0IGNsb25lIGh0dHBzOi8vZ2l0aHViLmNvbS9sb3ZhdG8vaGEtY29udGFpbmVyLmdpdApjZCBoYS1jb250YWluZXIKY3AgLmVudi5leGFtcGxlIC5lbnYgICAgIyB0aGVuIGVkaXQgLmVudjogc2V0IFZTQ09ERV9QQVNTV09SRCBhdCBtaW5pbXVtCiMgSWYgdGhlIGRhdGEgZm9sZGVycyBhbHJlYWR5IGV4aXN0IGVsc2V3aGVyZSBvbiB0aGUgUGksIG1vdmUvc3ltbGluayB0aGVtCiMgaGVyZSB3aXRoIHRoZXNlIGV4YWN0IG5hbWVzIOKAlCBjb21wb3NlIHVzZXMgcmVsYXRpdmUgcGF0aHMgKC4vaG9tZWFzc2lzdGFudC/igKYpLgp0YXNrIHVwCmBgYAoKUmVxdWlyZXMgRG9ja2VyIHdpdGggdGhlIENvbXBvc2UgcGx1Z2luIGFuZCBbVGFza10oaHR0cHM6Ly90YXNrZmlsZS5kZXYpCihgdGFza2AgYWxvbmUgbGlzdHMgZXZlcnkgYXZhaWxhYmxlIHRhc2spLgoKIyMgU3RvY2sgdnMgcGF0Y2hlZCBIb21lIEFzc2lzdGFudAoKT25lIHN3aXRjaCwgaW4gYC5lbnZgIOKAlCB0aGVyZSBpcyBubyBzZWNvbmQgY29tcG9zZSBmaWxlOgoKYGBgaW5pCiMgU3RvY2sgKGRlZmF1bHQpOiBwdWxsIHN0cmFpZ2h0IGZyb20gdXBzdHJlYW0KSEFfSU1BR0U9Z2hjci5pby9ob21lLWFzc2lzdGFudC9ob21lLWFzc2lzdGFudApIQV9UQUc9c3RhYmxlCgojIFBhdGNoZWQ6IHB1bGwgbXkgb3duIGltYWdlIGZyb20gR0hDUiAoc2FtZSBIQSB2ZXJzaW9uICsgcGF0Y2hlcykKSEFfSU1BR0U9Z2hjci5pby9sb3ZhdG8vaG9tZS1hc3Npc3RhbnQKSEFfVEFHPTIwMjYuMTEuMy10cGFwMQpgYGAKClRoZW4gYHRhc2sgcHVsbCAmJiB0YXNrIHJlc3RhcnRgLiBTd2l0Y2hpbmcgYmFjayBpcyB0aGUgc2FtZSB0d28gbGluZXMgaW4KcmV2ZXJzZSDigJQgY29uZmlnIGluIGAvY29uZmlnYCBpcyB1bnRvdWNoZWQgZWl0aGVyIHdheS4KCiMjIEhvdyBwYXRjaGVzIHdvcmsKCmBoYS1pbWFnZS9Eb2NrZXJmaWxlYCBidWlsZHMgYSB0aGluIGRlcml2ZWQgaW1hZ2U6IHVwc3RyZWFtIEhBIGFzIHRoZSBiYXNlLApwbHVzIHRoZSBwYXRjaGVzIGxpc3RlZCBpbiBgaGEtaW1hZ2UvcGF0Y2hlcy55YW1sYCBpbnN0YWxsZWQgb24gdG9wLgpDdXJyZW50bHk6IHRoZSBUUEFQIGZpeCBmb3IgS2FzYSBIUzIwMCBzd2l0Y2hlcyBvbiBmaXJtd2FyZSAxLjQuMAoocHl0aG9uLWthc2EgUFIgIzE1OTIsIHVubWVyZ2VkIHVwc3RyZWFtKS4KCi0gUHVzaCB0byBgbWFpbmAgdG91Y2hpbmcgYGhhLWltYWdlLyoqYCDigJQgb3IgcnVuIHRoZQogICpCdWlsZCBIQSBpbWFnZSogd29ya2Zsb3cgbWFudWFsbHkg4oCUIGFuZCBHaXRIdWIgQWN0aW9ucyBidWlsZHMKICBsaW51eC9hcm02NCBhbmQgcHVzaGVzIGBnaGNyLmlvL2xvdmF0by9ob21lLWFzc2lzdGFudDo8dmVyc2lvbj4tdHBhcDFgCiAgYW5kIGA6dHBhcGAuIE5vIHNjaGVkdWxlOiBpdCBidWlsZHMgb25seSB3aGVuIGFza2VkLgotIEVhY2ggcGF0Y2ggaW4gYHBhdGNoZXMueWFtbGAgaGFzIGEgcmVtb3ZhbCBjb25kaXRpb24uIFdoZW4gdXBzdHJlYW0KICBzaGlwcyB0aGUgZml4LCBkZWxldGUgdGhlIHBhdGNoLCByZWJ1aWxkIG9uY2UgdG8gY29uZmlybSwgdGhlbiBmbGlwCiAgYC5lbnZgIGJhY2sgdG8gc3RvY2sgYW5kIHN0b3AgdXNpbmcgdGhpcyBpbWFnZS4KCiMjIFVwZ3JhZGluZyBzdG9jayBIQQoKYGBgYmFzaAp0YXNrIHVwZ3JhZGUKYGBgCgpQaW5zIGBIQV9UQUdgIGluIGAuZW52YCB0byB0aGUgbGF0ZXN0IHN0YWJsZSwgYmFja3MgdXAKYGhvbWVhc3Npc3RhbnQvY29uZmlnYCB0byBgYmFja3Vwcy9gLCB0aGVuIHB1bGxzIGFuZCByZXN0YXJ0cy4KSW4gcGF0Y2hlZCBtb2RlLCB1cGdyYWRlIHVwc3RyZWFtIGZpcnN0LCB0aGVuIHJlYnVpbGQgdGhlIHBhdGNoZWQgaW1hZ2UKZm9yIHRoZSBuZXcgdmVyc2lvbiAod29ya2Zsb3cgaW5wdXQgYGhhX3ZlcnNpb25gKSBhbmQgYnVtcCBgSEFfVEFHYC4K
+# ha-container
+
+Home Assistant + services on a Raspberry Pi 5 (linux/arm64), run with Docker Compose.
+
+Repo root **is** the folder on the Pi: compose, scripts and the services' data
+folders live side by side. Data folders are never committed (see `.gitignore`).
+
+```
+ha-container/
+├── compose.yaml          # all services
+├── .env                  # local only — image switch, tag, secrets
+├── Taskfile.yml          # task up / down / upgrade / ...
+├── scripts/
+├── ha-image/             # patched Home Assistant image (optional, see below)
+├── homeassistant/        # data — NOT in git
+├── mosquitto/            # data — NOT in git
+├── nodered/              # data — NOT in git
+├── vscode/               # data — NOT in git
+├── frigate/              # data — NOT in git (service not enabled yet)
+└── flaresolverr/         # data — NOT in git
+```
+
+## Bootstrap on the Pi
+
+```bash
+git clone https://github.com/lovato/ha-container.git
+cd ha-container
+cp .env.example .env    # then edit .env: set VSCODE_PASSWORD at minimum
+# If the data folders already exist elsewhere on the Pi, move/symlink them
+# here with these exact names — compose uses relative paths (./homeassistant/…).
+task up
+```
+
+Requires Docker with the Compose plugin and [Task](https://taskfile.dev)
+(`task` alone lists every available task).
+
+## Stock vs patched Home Assistant
+
+One switch, in `.env` — there is no second compose file:
+
+```ini
+# Stock (default): pull straight from upstream
+HA_IMAGE=ghcr.io/home-assistant/home-assistant
+HA_TAG=stable
+
+# Patched: pull my own image from GHCR (same HA version + patches)
+HA_IMAGE=ghcr.io/lovato/home-assistant
+HA_TAG=2026.11.3-tpap1
+```
+
+Then `task pull && task restart`. Switching back is the same two lines in
+reverse — config in `/config` is untouched either way.
+
+## How patches work
+
+`ha-image/Dockerfile` builds a thin derived image: upstream HA as the base,
+plus the patches listed in `ha-image/patches.yaml` installed on top.
+Currently: the TPAP fix for Kasa HS200 switches on firmware 1.4.0
+(python-kasa PR #1592, unmerged upstream).
+
+- Push to `main` touching `ha-image/**` — or run the
+  *Build HA image* workflow manually — and GitHub Actions builds
+  linux/arm64 and pushes `ghcr.io/lovato/home-assistant:<version>-tpap1`
+  and `:tpap`. No schedule: it builds only when asked.
+- Each patch in `patches.yaml` has a removal condition. When upstream
+  ships the fix, delete the patch, rebuild once to confirm, then flip
+  `.env` back to stock and stop using this image.
+
+## Upgrading stock HA
+
+```bash
+task upgrade
+```
+
+Pins `HA_TAG` in `.env` to the latest stable, backs up
+`homeassistant/config` to `backups/`, then pulls and restarts.
+In patched mode, upgrade upstream first, then rebuild the patched image
+for the new version (workflow input `ha_version`) and bump `HA_TAG`.
