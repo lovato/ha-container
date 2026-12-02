@@ -1,1 +1,20 @@
-IyBMb2NhbCBjb25maWcgLyBzZWNyZXRzCi5lbnYKCiMgU2VydmljZSBkYXRhIOKAlCBsaXZlcyBvbiB0aGUgUGkgb25seSwgbmV2ZXIgaW4gZ2l0CmhvbWVhc3Npc3RhbnQvCm1vc3F1aXR0by8Kbm9kZXJlZC8KdnNjb2RlLwpmcmlnYXRlLwpmbGFyZXNvbHZlcnIvCgojIEJhY2t1cHMgbWFkZSBieSBzY3JpcHRzL3VwZ3JhZGUuc2gKYmFja3Vwcy8KCiMgSW5jb21pbmcgY29weSBvZiB0aGUgb2xkIFBpIGZpbGVzIChzZWUgcmVwbyB0bXAvIGRyb3ApCnRtcC8KCiMgQnVpbHQgd2hlZWxzIC8gcGF0Y2ggYXJ0ZWZhY3RzCioud2hsCmRpc3QvCg==
+# Local config / secrets
+.env
+
+# Service data — lives on the Pi only, never in git
+homeassistant/
+mosquitto/
+nodered/
+vscode/
+frigate/
+flaresolverr/
+
+# Backups made by scripts/upgrade.sh
+backups/
+
+# Incoming copy of the old Pi files (see repo tmp/ drop)
+tmp/
+
+# Built wheels / patch artefacts
+*.whl
+dist/
