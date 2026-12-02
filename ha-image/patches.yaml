@@ -1,0 +1,27 @@
+# Registry of patches applied in this image. One entry per patch:
+# keep it current — an entry with no removal condition is a patch forever.
+patches:
+  - id: tpap
+    enabled: true
+    description: >-
+      TPAP transport for python-kasa, so Home Assistant can talk to newer
+      TP-Link/Kasa devices again.
+    reason: >-
+      Kasa HS200 switches on firmware 1.4.0 switched from KLAP to TPAP
+      encryption; stock python-kasa fails with "Unsupported device ...
+      encrypt_type='TPAP'" and TRANSPORT_UNKNOWN_CREDENTIALS_ERROR (1003).
+    source:
+      repo: https://github.com/python-kasa/python-kasa
+      pr: 1592
+      commit: 8aa8392
+    upstream_tracking:
+      - https://github.com/python-kasa/python-kasa/issues/1590
+      - https://github.com/python-kasa/python-kasa/issues/1834
+    applies_to:
+      ha_base: ">=2026.11.1"
+      wheel: python-kasa (built in Dockerfile stage 1)
+    removal_condition: >-
+      Drop this patch (and stop using this image) once an official Home
+      Assistant release ships a python-kasa version with TPAP support —
+      i.e. when python-kasa #1590 is closed by a merged PR in a release
+      that HA pins.
