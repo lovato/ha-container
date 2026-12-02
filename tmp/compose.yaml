@@ -1,0 +1,61 @@
+services:
+  flaresolverr:
+    image: ghcr.io/flaresolverr/flaresolverr:latest
+    container_name: flaresolverr
+    environment:
+      - TZ=America/New_York # Change to your timezone
+      - LOG_LEVEL=info
+    ports:
+      - "8191:8191"
+    restart: unless-stopped
+  homeassistant:
+    container_name: homeassistant
+    image: ghcr.io/home-assistant/home-assistant:stable
+    volumes:
+      - /home/services/ha/homeassistant/config/:/config  # Persistent storage for HA configuration
+      - /home/services/ha/homeassistant/downloads/:/downloads
+      - /run/dbus:/run/dbus:ro
+      - /etc/localtime:/etc/localtime:ro
+      - /dev/ttyUSB0:/dev/ttyUSB0
+    environment:
+      - TZ=America/Los_Angeles  # Replace with your timezone
+    restart: unless-stopped
+    network_mode: host  # Recommended for discovery and local integrations
+    privileged: true
+    depends_on:
+      - mosquitto
+
+  mosquitto:
+    container_name: mosquitto
+    image: eclipse-mosquitto:2
+    network_mode: host
+    volumes:
+      - /home/services/ha/mosquitto/config:/mosquitto/config
+      - /home/services/ha/mosquitto/data:/mosquitto/data
+      - /home/services/ha/mosquitto/log:/mosquitto/log
+    restart: unless-stopped
+
+  nodered:
+    container_name: nodered
+    image: nodered/node-red:latest
+    network_mode: host
+    volumes:
+      - /home/services/ha/nodered/data:/data
+    environment:
+      - TZ=America/Los_Angeles  # Replace with your timezone
+    restart: unless-stopped
+    depends_on:
+      - homeassistant
+      - mosquitto
+
+  vscode:
+    container_name: vscode
+    image: codercom/code-server:latest
+    network_mode: host
+    volumes:
+      - /home/services/ha/vscode/code:/home/coder/code
+      - /home/services/ha/homeassistant/config/:/home/coder/code/ha_config
+    environment:
+      - PASSWORD=1qaz2wsx  # Set a password for VS Code
+      - TZ=America/Los_Angeles  # Replace with your timezone
+    restart: unless-stopped
