@@ -1,5 +1,10 @@
 # Patched Home Assistant image — see patches.yaml for what/why and when to drop it.
 #
+# Global build args: ARGs used in a FROM must be declared before the first
+# FROM, otherwise they are empty at parse time.
+ARG HA_VERSION=2026.11.3
+ARG HA_IMAGE_UPSTREAM=ghcr.io/home-assistant/home-assistant
+
 # Stage 1: build the python-kasa wheel from the TPAP PR branch (pure Python,
 # arch-independent, so this stage does not need QEMU/arm64).
 FROM python:3.13-slim AS kasa-wheel
@@ -15,8 +20,6 @@ RUN git clone --filter=blob:none "${KASA_REPO}" . \
     && pip wheel --no-deps -w /dist .
 
 # Stage 2: upstream HA + the patched wheel on top.
-ARG HA_VERSION=2026.11.3
-ARG HA_IMAGE_UPSTREAM=ghcr.io/home-assistant/home-assistant
 FROM ${HA_IMAGE_UPSTREAM}:${HA_VERSION}
 COPY --from=kasa-wheel /dist/python_kasa-*.whl /tmp/
 RUN pip install --no-deps --force-reinstall /tmp/python_kasa-*.whl \
