@@ -10,7 +10,7 @@ ARG HA_IMAGE_UPSTREAM=ghcr.io/home-assistant/home-assistant
 FROM python:3.13-slim AS kasa-wheel
 ARG KASA_REPO=https://github.com/python-kasa/python-kasa.git
 ARG KASA_PR=1592
-ARG KASA_COMMIT=8aa8392
+ARG KASA_COMMIT=a1e4120494ea07c8c64e508ba4afca08f3ea0065
 RUN apt-get update && apt-get install -y --no-install-recommends git \
     && rm -rf /var/lib/apt/lists/*
 WORKDIR /src
