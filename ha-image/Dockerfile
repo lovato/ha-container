@@ -2,7 +2,7 @@
 #
 # Global build args: ARGs used in a FROM must be declared before the first
 # FROM, otherwise they are empty at parse time.
-ARG HA_VERSION=2026.11.3
+ARG HA_VERSION=2026.12.2
 ARG HA_IMAGE_UPSTREAM=ghcr.io/home-assistant/home-assistant
 
 # Stage 1: build the python-kasa wheel from the TPAP PR branch (pure Python,
