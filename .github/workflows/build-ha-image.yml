@@ -11,14 +11,14 @@ on:
       ha_version:
         description: "Upstream HA version to base the image on"
         required: false
-        default: "2026.11.3"
+        default: "2026.12.2"
 
 permissions:
   contents: read
   packages: write
 
 env:
-  HA_VERSION: ${{ inputs.ha_version || '2026.11.3' }}
+  HA_VERSION: ${{ inputs.ha_version || '2026.12.2' }}
   IMAGE: ghcr.io/lovato/home-assistant
 
 jobs:
