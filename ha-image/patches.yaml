@@ -13,7 +13,7 @@ patches:
     source:
       repo: https://github.com/python-kasa/python-kasa
       pr: 1592
-      commit: 8aa8392
+      commit: a1e4120494ea07c8c64e508ba4afca08f3ea0065
     upstream_tracking:
       - https://github.com/python-kasa/python-kasa/issues/1590
       - https://github.com/python-kasa/python-kasa/issues/1834
