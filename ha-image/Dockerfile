@@ -1,12 +1,7 @@
 # Patched Home Assistant image — see patches.yaml for what/why and when to drop it.
-#
-# Global build args: ARGs used in a FROM must be declared before the first
-# FROM, otherwise they are empty at parse time.
 ARG HA_VERSION=2026.12.3
 ARG HA_IMAGE_UPSTREAM=ghcr.io/home-assistant/home-assistant
 
-# Stage 1: build the python-kasa wheel from the TPAP PR branch (pure Python,
-# arch-independent, so this stage does not need QEMU/arm64).
 FROM python:3.13-slim AS kasa-wheel
 ARG KASA_REPO=https://github.com/python-kasa/python-kasa.git
 ARG KASA_PR=1592
@@ -19,13 +14,12 @@ RUN git clone --filter=blob:none "${KASA_REPO}" . \
     && git checkout "${KASA_COMMIT}" \
     && pip wheel --no-deps -w /dist .
 
-# Stage 2: upstream HA + the patched wheel on top.
 FROM ${HA_IMAGE_UPSTREAM}:${HA_VERSION}
 COPY --from=kasa-wheel /dist/python_kasa-*.whl /tmp/
+# TPAP adds passlib + ecdsa deps that stock HA does not ship; install them
+# explicitly (2026-12-21: missing passlib killed the whole tplink integration).
 RUN pip install --no-deps --force-reinstall /tmp/python_kasa-*.whl \
+    && pip install passlib ecdsa \
     && rm -f /tmp/python_kasa-*.whl
-# VERIFY ON FIRST BUILD: HA's image may install into a venv, so confirm the
-# running container actually imports this wheel, not the stock library:
-#   docker exec homeassistant python3 -c \
-#     "from kasa.transports.tpaptransport import TpapTransport; print('tpap ok')"
-# If that fails, install the wheel with the venv's pip instead of `pip`.
+# Smoke test at build time so a broken wheel never ships again:
+RUN python3 -c "from kasa.transports.tpaptransport import TpapTransport; print('tpap ok')"
